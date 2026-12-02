@@ -11,11 +11,11 @@
 
   function pageHome() {
     var c = CONTENT;
-    // The next public events from Admin, or content.js's next meeting until the API answers.
+    // The next events a leader ticked "Show on the public site" in Admin. Nothing is written in the
+    // code, so no date or place shows before the API answers or once events are members-only (F147).
     var coming = (info().upcoming_events || []).map(function (e) {
       return { day: String(Number(e.date.slice(8))), month: longDate(e.date).split(' ')[1], title: e.title, note: Core.weekday(e.date) + ' at ' + e.time + (e.place ? ', ' + e.place : '') };
     });
-    if (!coming.length && c.nextMeeting) coming = [c.nextMeeting];
     return '<section class="hero"><div class="tie" aria-hidden="true"></div><div class="wrap">' +
       '<h1>The Masters Club</h1>' +
       '<p class="lead">' + esc(c.tagline) + '</p>' +

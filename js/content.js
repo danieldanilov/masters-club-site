@@ -1,7 +1,7 @@
 // Everything a leader might want to change on the public pages lives here.
 // Edit the text between the quotes, commit, and the site updates on its own.
 var CONTENT = {
-  tagline: 'An invite-only community of Reichman graduate students and alumni, for people who do, not just talk.',
+  tagline: 'An exclusive graduate community at Reichman University for ambitious doers, future leaders, and meaningful connections.',
 
   club: 'A hand-picked cohort each semester, up to 50 people, meeting for curated sessions with founders, operators and investors.',
   community: 'Everyone who has been through a cohort, for life: dinners, low-key meetups, and a directory of who can help with what.',
@@ -10,14 +10,6 @@ var CONTENT = {
 
   giveFirst: 'Give first.',
   giveFirstRest: 'Intros, advice, jobs. You get out of the club what you put in.',
-
-  // Dates come from Kishon's sheet "The Masters Club - Gantt 26/27".
-  nextMeeting: {
-    day: '2',
-    month: 'December',
-    title: 'Meeting 1, hosted by Playtika',
-    note: 'Members RSVP in the WhatsApp event.'
-  },
 
   applyUrl: 'https://forms.gle/umgLKBHcCzH7N6uS8',
 
@@ -44,11 +36,11 @@ var CONTENT = {
 
   // Photos are built from assets/leaders by tools/build-images.sh.
   leaders: [
-    { name: 'Michael Kishon', role: 'Founder, club lead', photo: 'img/leaders/michael-kishon.jpg', linkedin: 'https://www.linkedin.com/in/michael-kishon' },
+    { name: 'Michael Kishon', role: 'Co-founder, club lead', photo: 'img/leaders/michael-kishon.jpg', linkedin: 'https://www.linkedin.com/in/michael-kishon' },
     { name: 'Noy Segal Swisa', role: 'Club lead', photo: 'img/leaders/noy-segal-swisa.jpg', linkedin: 'https://www.linkedin.com/in/noy-segal26' },
     { name: 'Dor Bitton', role: 'Club lead', photo: 'img/leaders/dor-bitton.jpg', linkedin: 'https://www.linkedin.com/in/dor-bitton22' },
-    { name: 'Maor Kaufman', role: 'Community lead', photo: 'img/leaders/maor-kaufman.jpg', linkedin: 'https://www.linkedin.com/in/maor-kaufman' },
-    { name: 'Omri Bitan', role: 'Community lead', photo: 'img/leaders/omri-bitan.jpg', linkedin: 'https://www.linkedin.com/in/omri-bitan' },
+    { name: 'Maor Kaufman', role: 'Co-founder, community lead', photo: 'img/leaders/maor-kaufman.jpg', linkedin: 'https://www.linkedin.com/in/maor-kaufman' },
+    { name: 'Omri Bitan', role: 'Co-founder, community lead', photo: 'img/leaders/omri-bitan.jpg', linkedin: 'https://www.linkedin.com/in/omri-bitan' },
     { name: 'Daniel Danilov', role: 'Community lead', photo: 'img/leaders/daniel-danilov.jpg', linkedin: 'https://www.linkedin.com/in/danieldanilov' }
   ],
 
@@ -112,7 +104,7 @@ var CONTENT = {
   // Admin's list and order, so the page doesn't change under the reader.
   partners: [
     { name: 'Reichman University', note: "The club's home university", url: 'https://www.runi.ac.il/en/', logo: 'img/partners/reichman-university.png' },
-    { name: 'Playtika', note: 'Hosts meetings 1 and 3 of Cohort 2', url: 'https://www.playtika.com', logo: 'img/partners/playtika.png' }
+    { name: 'Reichman University Student Union', note: "Reichman's student union, home of the university's clubs", url: 'https://www.runi.ac.il/students/student-union' }
   ],
 
   // The Partners page: who a partner reaches, then how a partnership works. Admin's "Opening line
